@@ -16,8 +16,11 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[My Github](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/tree/main/RazorPagesMovies)
+![HomePage](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/RazorPagesMovies/ScreenShots/Page%20.png)
+![Task 1 ](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/RazorPagesMovies/ScreenShots/Task%201%20.png)
+
+_Unfortunately migration didn't work on mac like the microsoft page showed._ 
 
  
 ## Task 2 MVC Movies (8 Marks)
