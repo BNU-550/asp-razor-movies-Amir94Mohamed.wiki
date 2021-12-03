@@ -43,9 +43,12 @@ Screenshot your code and working UI where appropriate
 Created MVC Movies
 ![Created MVC Movies](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP-MVC-Movies/ScreenShots%20%20MVC/Mainpage.png)
 
+Project Files
+
 ![Project Files](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP-MVC-Movies/ScreenShots%20%20MVC/Project%20Files.png)
 
 Testing New Controller
+
 ![Testing Controller](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP-MVC-Movies/ScreenShots%20%20MVC/Movie%20list%201st%20stage.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
@@ -90,18 +93,20 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Entity Framework enables us to use LINQ queries (C#/VB.NET) to extract data from the underlying database. The database will translate this LINQ queries to the database-specific query language (e.g. SQL for a relational database). EF also enables us to perform raw SQL queries directly to the database.
 
 ## Question 6 (6 marks)
 
-Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
+Research the following concepts and explain in your own words what they are and how they differ from each other
 
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
+-Database First: This allows you to reverse engineer a model from an existing database.
 
-[INSERT ANSWER HERE]
+-Model First: This defines your model in an Entity Framework designer which then generates SQL. This will build a database schema to monitor your model and then perform SQL which creates a schema in your database.
+
+-Code First: You start with the domain of your app and start building classes for your Domain Entity.
+
+Each of these concepts differ from one another. Database first reverses a model from an existing database. Which is its only command. Model First uses SQL which does not use code to test the different uses of databases and Code First is using only code to successfully build a working domain.
+
 
 ## Question 7 (2 mark): 
 
