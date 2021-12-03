@@ -67,7 +67,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/tree/main/ASP_RazorContoso](Razor Contoso Code)
 
 Project Files
 ![Project Files](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP_RazorContoso/ScreenShots/Project%20Files.png)
