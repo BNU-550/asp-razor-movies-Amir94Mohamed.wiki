@@ -38,8 +38,15 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[MVC Razor Page Movies](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/tree/main/ASP-MVC-Movies)
+
+Created MVC Movies
+![Created MVC Movies](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP-MVC-Movies/ScreenShots%20%20MVC/Mainpage.png)
+
+![Project Files](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP-MVC-Movies/ScreenShots%20%20MVC/Project%20Files.png)
+
+Testing New Controller
+![Testing Controller](https://github.com/BNU-550/asp-razor-movies-Amir94Mohamed/blob/main/ASP-MVC-Movies/ScreenShots%20%20MVC/Movie%20list%201st%20stage.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
